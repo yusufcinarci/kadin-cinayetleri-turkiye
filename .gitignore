@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Notebook'larin otomatik urettigi yedekler
+*_v1_backup.csv
+*_backup.csv
+*_backup.ipynb
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Yerel arac/editor ayarlari
+.claude/

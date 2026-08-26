@@ -1,0 +1,11 @@
+pandas>=2.3
+numpy>=2.0
+matplotlib>=3.10
+seaborn>=0.13
+requests>=2.32
+beautifulsoup4>=4.13
+statsmodels>=0.14
+pmdarima>=2.1
+scipy>=1.13
+jupyter
+notebook
